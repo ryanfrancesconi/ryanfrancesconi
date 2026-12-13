@@ -1,5 +1,5 @@
-[<img width="103" height="27" alt="spfk-" src="https://github.com/user-attachments/assets/2d24eac0-dee4-4db7-95b6-e3b152b7d25d" /><svg width="103" height="27" viewBox="0 0 103 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="103" height="27" rx="8" fill="#D9D9D9" fill-opacity="0.1"/>
+[<img width="103" height="27" alt="spfk-" src="https://github.com/user-attachments/assets/67334b28-5059-4bf7-8f9b-a7f6fd027a9b" /><svg width="103" height="27" viewBox="0 0 103 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="103" height="27" rx="8" fill="white" fill-opacity="0.06"/>
 <path d="M83.1689 10.3597L84.5007 7.93975L88.9726 10.7997L88.7649 5.53198H91.4041L91.1963 10.7997L95.6682 7.95197L97 10.3597L92.3815 12.7675L97 15.1875L95.6682 17.5953L91.1963 14.7475L91.4041 20.003H88.7649L88.9726 14.7353L84.5007 17.583L83.1689 15.1875L87.7752 12.7675L83.1689 10.3597Z" fill="#C3E559"/>
 <path d="M81.0915 14.2831H68.1401V11.252H81.0915V14.2831Z" fill="#C3E559"/>
 <path d="M57.4124 12.5477L62.1042 7.13331H65.9286L60.9435 12.7433L66.2707 20.6144H62.3975L58.4876 14.8577L57.2047 16.141V20.6144H53.8691V2H57.2047V12.5477H57.4124Z" fill="#C3E559"/>
